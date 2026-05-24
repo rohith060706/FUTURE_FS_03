@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏋️ inside fitness - Premium Gym & Fitness Website
 
 A highly modern, premium, and futuristic fitness website built with **HTML, CSS, and JavaScript** (No frameworks). This project showcases a professional-grade startup fitness brand with cutting-edge UI/UX design.
@@ -712,3 +713,6 @@ inside fitness demonstrates professional-grade web development with a modern, pr
 **Made with ❤️ for Future Interns | Full Stack Web Development**
 
 **Happy Coding! 🚀**
+=======
+# FUTURE_FS_03
+>>>>>>> ff55419eb4225f71aa39ba41656b8bd3513eb7ea
