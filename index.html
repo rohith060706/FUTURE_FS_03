@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="inside fitness - Transform Your Body Into A Masterpiece. Premium Fitness Training & Coaching.">
+    <meta name="keywords" content="fitness, gym, personal training, weight loss, muscle gain">
+    <meta name="author" content="inside fitness">
+    <title>inside fitness - Premium Gym & Fitness Training</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS (Animate On Scroll) Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>inside fitness</p>
+        </div>
+    </div>
+
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow"></div>
+
+    <!-- Floating Particles Background -->
+    <div class="particles-container" id="particlesContainer"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i>
+                <span>inside fitness</span>
+            </div>
+            
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#trainers" class="nav-link">Trainers</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#transformation" class="nav-link">Transformation</a></li>
+                <li><a href="#bmi-calculator" class="nav-link">BMI Calculator</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="hero-text">
+                <h1 class="hero-title">Transform Your Body<br>Into A <span class="gradient-text">Masterpiece</span></h1>
+                <p class="hero-subtitle">Join inside fitness and unlock your strongest version. Train with the best, become your best.</p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" data-aos="zoom-in" data-aos-delay="200">
+                        <span>Join Now</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary" data-aos="zoom-in" data-aos-delay="400">
+                        <span>Free Trial</span>
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <div class="scroll-indicator" id="scrollIndicator">
+                <span>Scroll to explore</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Background Effects -->
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About inside fitness</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                We are committed to transforming lives through fitness, dedication, and professional guidance.
+            </p>
+
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h3>Our Mission</h3>
+                    <p>
+                        At inside fitness, we believe that every individual has the potential to become their strongest self. 
+                        Our mission is to provide world-class fitness training, nutrition coaching, and support to help you achieve 
+                        your goals. We combine cutting-edge facilities with expert trainers to create an environment where transformation happens.
+                    </p>
+                    <p>
+                        With over 10 years of experience, we've helped thousands of clients achieve remarkable results. 
+                        Join our community today and experience the inside fitness difference.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h4><span class="counter" data-target="500">0</span>+</h4>
+                            <p>Active Members</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="stat-icon">
+                            <i class="fas fa-person-hiking"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h4><span class="counter" data-target="15">0</span>+</h4>
+                            <p>Professional Trainers</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h4><span class="counter" data-target="10">0</span> Years</h4>
+                            <p>Experience</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="stat-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h4>24/7</h4>
+                            <p>Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs / Services Section -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Programs</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Choose from our comprehensive fitness programs designed for every goal and fitness level.
+            </p>
+
+            <div class="programs-grid">
+                <!-- Weight Training Program -->
+                <div class="program-card" data-program="weight-training" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="program-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Weight Training</h3>
+                    <p>Build strength and muscle with our expertly designed weight training programs using state-of-the-art equipment.</p>
+                    <button class="program-link" type="button">Learn More <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Cardio Program -->
+                <div class="program-card" data-program="cardio" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="program-icon">
+                        <i class="fas fa-heart-pulse"></i>
+                    </div>
+                    <h3>Cardio</h3>
+                    <p>Boost your cardiovascular health and endurance with high-intensity interval training and cardio sessions.</p>
+                    <button class="program-link" type="button">Learn More <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Personal Training -->
+                <div class="program-card" data-program="personal-training" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="program-icon">
+                        <i class="fas fa-person-walking"></i>
+                    </div>
+                    <h3>Personal Training</h3>
+                    <p>One-on-one coaching with certified trainers tailored to your specific goals and fitness level.</p>
+                    <button class="program-link" type="button">Learn More <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Fat Loss Program -->
+                <div class="program-card" data-program="fat-loss" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="program-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Fat Loss Program</h3>
+                    <p>Accelerate your weight loss journey with science-backed nutrition and exercise protocols.</p>
+                    <button class="program-link" type="button">Learn More <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Muscle Gain Program -->
+                <div class="program-card" data-program="muscle-gain" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="program-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Muscle Gain Program</h3>
+                    <p>Strategic hypertrophy training designed to maximize muscle growth and development.</p>
+                    <button class="program-link" type="button">Learn More <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- CrossFit -->
+                <div class="program-card" data-program="crossfit" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="program-icon">
+                        <i class="fas fa-person-running"></i>
+                    </div>
+                    <h3>CrossFit</h3>
+                    <p>High-intensity functional fitness combining weightlifting, gymnastics, and metabolic conditioning.</p>
+                    <button class="program-link" type="button">Learn More <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Yoga & Flexibility -->
+                <div class="program-card" data-program="yoga-flexibility" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="program-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Yoga & Flexibility</h3>
+                    <p>Improve flexibility, balance, and mental wellness through guided yoga and stretching sessions.</p>
+                    <button class="program-link" type="button">Learn More <i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Nutrition Coaching -->
+                <div class="program-card" data-program="nutrition-coaching" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="program-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Nutrition Coaching</h3>
+                    <p>Personalized meal plans and nutrition guidance to fuel your fitness journey and optimize results.</p>
+                    <button class="program-link" type="button">Learn More <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Details Modal -->
+    <div class="program-modal" id="programModal" aria-hidden="true">
+        <div class="program-modal-panel" role="dialog" aria-modal="true" aria-labelledby="programModalTitle">
+            <button class="program-modal-close" id="programModalClose" type="button" aria-label="Close program details">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="program-modal-header">
+                <div class="program-modal-icon" id="programModalIcon">
+                    <i class="fas fa-dumbbell"></i>
+                </div>
+                <div>
+                    <h3 id="programModalTitle">Program Details</h3>
+                    <p id="programModalIntro">Basic information about this program.</p>
+                </div>
+            </div>
+
+            <div class="program-modal-grid">
+                <div class="program-detail-block">
+                    <h4>Basic Information</h4>
+                    <ul id="programModalBasics"></ul>
+                </div>
+
+                <div class="program-detail-block">
+                    <h4>Best For</h4>
+                    <ul id="programModalBestFor"></ul>
+                </div>
+            </div>
+
+            <div class="program-recommendation">
+                <label for="customerGoal">Customer Requirement</label>
+                <select id="customerGoal">
+                    <option value="general">General fitness</option>
+                    <option value="fatLoss">Weight loss</option>
+                    <option value="muscleGain">Muscle gain</option>
+                    <option value="beginner">Beginner friendly</option>
+                    <option value="recovery">Flexibility and recovery</option>
+                </select>
+                <p id="programRecommendationText"></p>
+            </div>
+
+            <a class="btn btn-primary program-contact-btn" href="#contact">
+                <span>Talk To Trainer</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Workout Plans Section -->
+    <section class="workout-plans" id="workout-plans">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Workout Plans</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Choose your fitness level and start your transformation journey.
+            </p>
+
+            <div class="plans-grid">
+                <!-- Beginner Plan -->
+                <div class="plan-card beginner" data-aos="flip-left" data-aos-delay="100">
+                    <div class="plan-header">
+                        <h3>Beginner Plan</h3>
+                        <span class="difficulty">Beginner</span>
+                    </div>
+                    <div class="plan-details">
+                        <div class="plan-info">
+                            <p><i class="fas fa-calendar"></i> 3 Days/Week</p>
+                            <p><i class="fas fa-fire"></i> 300-400 Calories</p>
+                            <p><i class="fas fa-clock"></i> 45 mins/Session</p>
+                        </div>
+                        <div class="plan-schedule">
+                            <h4>Weekly Schedule:</h4>
+                            <ul>
+                                <li>Monday - Full Body Strength</li>
+                                <li>Wednesday - Cardio & Core</li>
+                                <li>Friday - Flexibility & Recovery</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Intermediate Plan -->
+                <div class="plan-card intermediate featured" data-aos="flip-left" data-aos-delay="200">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3>Intermediate Plan</h3>
+                        <span class="difficulty">Intermediate</span>
+                    </div>
+                    <div class="plan-details">
+                        <div class="plan-info">
+                            <p><i class="fas fa-calendar"></i> 5 Days/Week</p>
+                            <p><i class="fas fa-fire"></i> 500-600 Calories</p>
+                            <p><i class="fas fa-clock"></i> 60 mins/Session</p>
+                        </div>
+                        <div class="plan-schedule">
+                            <h4>Weekly Schedule:</h4>
+                            <ul>
+                                <li>Monday - Chest & Triceps</li>
+                                <li>Tuesday - Back & Biceps</li>
+                                <li>Wednesday - Legs & Core</li>
+                                <li>Thursday - Cardio & HIIT</li>
+                                <li>Friday - Full Body</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advanced Plan -->
+                <div class="plan-card advanced" data-aos="flip-left" data-aos-delay="300">
+                    <div class="plan-header">
+                        <h3>Advanced Beast Mode</h3>
+                        <span class="difficulty">Advanced</span>
+                    </div>
+                    <div class="plan-details">
+                        <div class="plan-info">
+                            <p><i class="fas fa-calendar"></i> 6 Days/Week</p>
+                            <p><i class="fas fa-fire"></i> 700-800 Calories</p>
+                            <p><i class="fas fa-clock"></i> 90 mins/Session</p>
+                        </div>
+                        <div class="plan-schedule">
+                            <h4>Weekly Schedule:</h4>
+                            <ul>
+                                <li>Monday - Chest & Shoulders</li>
+                                <li>Tuesday - Back & Lats</li>
+                                <li>Wednesday - Legs & Glutes</li>
+                                <li>Thursday - Arms & Abs</li>
+                                <li>Friday - Full Body Power</li>
+                                <li>Saturday - Conditioning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section class="bmi-calculator" id="bmi-calculator">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">BMI Calculator</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Calculate your Body Mass Index to understand your fitness baseline.
+            </p>
+
+            <div class="bmi-content">
+                <div class="bmi-calculator-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="bmi-form">
+                        <div class="form-group">
+                            <label for="height">Height (cm)</label>
+                            <input type="number" id="height" placeholder="180" min="100" max="250">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="weight">Weight (kg)</label>
+                            <input type="number" id="weight" placeholder="75" min="20" max="300">
+                        </div>
+
+                        <button class="btn btn-primary btn-full" onclick="calculateBMI()">
+                            Calculate BMI
+                        </button>
+                    </div>
+
+                    <div class="bmi-result" id="bmiResult" style="display: none;">
+                        <div class="result-value">
+                            <h3>Your BMI</h3>
+                            <p class="bmi-number" id="bmiNumber">0</p>
+                        </div>
+                        <div class="result-category">
+                            <p class="category" id="bmiCategory">-</p>
+                            <p class="category-description" id="categoryDescription">-</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bmi-chart" data-aos="fade-left" data-aos-delay="300">
+                    <h3>BMI Categories</h3>
+                    <div class="chart-item">
+                        <span class="category-badge underweight">Underweight</span>
+                        <span class="range">BMI < 18.5</span>
+                    </div>
+                    <div class="chart-item">
+                        <span class="category-badge normal">Normal Weight</span>
+                        <span class="range">18.5 - 24.9</span>
+                    </div>
+                    <div class="chart-item">
+                        <span class="category-badge overweight">Overweight</span>
+                        <span class="range">25 - 29.9</span>
+                    </div>
+                    <div class="chart-item">
+                        <span class="category-badge obese">Obese</span>
+                        <span class="range">BMI ≥ 30</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Gallery Section -->
+    <section class="transformation" id="transformation">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Client Transformations</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Inspiring before and after transformations from our dedicated members.
+            </p>
+
+            <div class="transformation-slider" data-aos="zoom-in" data-aos-delay="200">
+                <div class="transformation-card">
+                    <div class="transformation-image">
+                        <img src="images/transformation-fat-loss.png" alt="Client fat loss before and after transformation">
+                    </div>
+                    <div class="transformation-info">
+                        <h3>Marcus Reed</h3>
+                        <p>Fat loss transformation in 6 months</p>
+                    </div>
+                </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-image">
+                        <img src="images/transformation-muscle-gain.png" alt="Client muscle gain before and after transformation">
+                    </div>
+                    <div class="transformation-info">
+                        <h3>James Carter</h3>
+                        <p>12-week muscle gain progress</p>
+                    </div>
+                </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-image">
+                        <img src="images/transformation-lifestyle.png" alt="Client lifestyle before and after transformation">
+                    </div>
+                    <div class="transformation-info">
+                        <h3>Emily Chen</h3>
+                        <p>Complete lifestyle transformation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section class="trainers" id="trainers">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Professional Trainers</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Certified and experienced fitness professionals dedicated to your success.
+            </p>
+
+            <div class="trainers-grid">
+                <!-- Trainer 1 -->
+                <div class="trainer-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="trainer-image">
+                        <img src="images/trainer-1.png?v=2" alt="Naveen Golden Boy fitness trainer">
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Naveen Golden Boy</h3>
+                        <p class="specialty">Bodybuilding & Strength Training</p>
+                        <p class="experience"><i class="fas fa-star"></i> 9 Years Experience</p>
+                        <div class="trainer-socials">
+                            <a href="https://instagram.com/inside_fitness_999" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://facebook.com/insidefitness" target="_blank"><i class="fab fa-facebook"></i></a>
+                            <a href="https://twitter.com/insidefitness" target="_blank"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 2 -->
+                <div class="trainer-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="trainer-image">
+                        <img src="images/trainer-2.png?v=2" alt="Priya Sharma fitness trainer">
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Priya Sharma</h3>
+                        <p class="specialty">Fat Loss & Nutrition Coaching</p>
+                        <p class="experience"><i class="fas fa-star"></i> 7 Years Experience</p>
+                        <div class="trainer-socials">
+                            <a href="https://instagram.com/inside_fitness_999" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://facebook.com/insidefitness" target="_blank"><i class="fab fa-facebook"></i></a>
+                            <a href="https://twitter.com/insidefitness" target="_blank"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 3 -->
+                <div class="trainer-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="trainer-image">
+                        <img src="images/trainer-3.png?v=2" alt="Arjun Reddy fitness trainer">
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Arjun Reddy</h3>
+                        <p class="specialty">CrossFit & HIIT Conditioning</p>
+                        <p class="experience"><i class="fas fa-star"></i> 6 Years Experience</p>
+                        <div class="trainer-socials">
+                            <a href="https://instagram.com/inside_fitness_999" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://facebook.com/insidefitness" target="_blank"><i class="fab fa-facebook"></i></a>
+                            <a href="https://twitter.com/insidefitness" target="_blank"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 4 -->
+                <div class="trainer-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="trainer-image">
+                        <img src="images/trainer-4.png?v=2" alt="Kavya Nair fitness trainer">
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Kavya Nair</h3>
+                        <p class="specialty">Yoga, Mobility & Recovery</p>
+                        <p class="experience"><i class="fas fa-star"></i> 5 Years Experience</p>
+                        <div class="trainer-socials">
+                            <a href="https://instagram.com/inside_fitness_999" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://facebook.com/insidefitness" target="_blank"><i class="fab fa-facebook"></i></a>
+                            <a href="https://twitter.com/insidefitness" target="_blank"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Client Testimonials</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Hear from our satisfied members about their fitness journey.
+            </p>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card" data-aos="flip-up" data-aos-delay="100">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="testimonial-meta">
+                            <h4>John Adams</h4>
+                            <p class="role">Marketing Manager</p>
+                        </div>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "inside fitness completely transformed my life. The trainers are professional and supportive. 
+                        I've never felt stronger!"
+                    </p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card" data-aos="flip-up" data-aos-delay="200">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="testimonial-meta">
+                            <h4>Lisa Chen</h4>
+                            <p class="role">Software Engineer</p>
+                        </div>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "The nutrition coaching here is phenomenal. They helped me understand my body better and achieve 
+                        my fitness goals."
+                    </p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card" data-aos="flip-up" data-aos-delay="300">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="testimonial-meta">
+                            <h4>Michael Torres</h4>
+                            <p class="role">Entrepreneur</p>
+                        </div>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Best decision I made for my health. The community is amazing and motivating. Highly recommended!"
+                    </p>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card" data-aos="flip-up" data-aos-delay="400">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="testimonial-meta">
+                            <h4>Rachel Johnson</h4>
+                            <p class="role">Fitness Coach</p>
+                        </div>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Professional facilities and world-class trainers. This gym sets the standard for premium fitness!"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Pricing Plans</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Choose the perfect plan for your fitness journey.
+            </p>
+
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="pricing-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="pricing-header">
+                        <h3>Basic</h3>
+                        <p class="price"><span>Rs.</span>2000<span>/month</span></p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Gym Access</li>
+                        <li><i class="fas fa-check"></i> Basic Equipment</li>
+                        <li><i class="fas fa-check"></i> Group Classes</li>
+                        <li><i class="fas fa-times"></i> Personal Training</li>
+                        <li><i class="fas fa-times"></i> Nutrition Coaching</li>
+                    </ul>
+                    <button class="btn btn-secondary btn-full">Get Started</button>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="pricing-card featured" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <p class="price"><span>Rs.</span>6000<span>/month</span></p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Gym Access</li>
+                        <li><i class="fas fa-check"></i> All Equipment</li>
+                        <li><i class="fas fa-check"></i> Group Classes</li>
+                        <li><i class="fas fa-check"></i> 4 Personal Sessions</li>
+                        <li><i class="fas fa-check"></i> Nutrition Coaching</li>
+                    </ul>
+                    <button class="btn btn-primary btn-full">Get Started</button>
+                </div>
+
+                <!-- Elite Plan -->
+                <div class="pricing-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="pricing-header">
+                        <h3>Elite</h3>
+                        <p class="price"><span>Rs.</span>12000<span>/month</span></p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Gym Access</li>
+                        <li><i class="fas fa-check"></i> All Equipment</li>
+                        <li><i class="fas fa-check"></i> Group Classes</li>
+                        <li><i class="fas fa-check"></i> Unlimited Personal Training</li>
+                        <li><i class="fas fa-check"></i> Priority Nutrition Coaching</li>
+                    </ul>
+                    <button class="btn btn-secondary btn-full">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Have questions? We'd love to hear from you. Send us a message!
+            </p>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper" data-aos="fade-right" data-aos-delay="200">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone" id="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info" data-aos="fade-left" data-aos-delay="200">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>
+                                inside fitness<br>
+                                <a href="https://maps.app.goo.gl/tPK6iHcBsevbrZ8n7?g_st=aw" target="_blank" rel="noopener">View on Google Maps</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone</h4>
+                            <p>+91 9247415785</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>info@insidefitness.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Hours</h4>
+                            <p>Mon - Fri: 6:00 AM - 10:00 PM<br>Sat - Sun: 8:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Location -->
+            <div class="map-container" data-aos="zoom-in" data-aos-delay="300">
+                <a class="map-link-card" href="https://maps.app.goo.gl/tPK6iHcBsevbrZ8n7?g_st=aw" target="_blank" rel="noopener">
+                    <i class="fas fa-map-location-dot"></i>
+                    <span>Open inside fitness Location</span>
+                    <small>Tap to navigate with Google Maps</small>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <span>inside fitness</span>
+                </div>
+                <p>Transforming lives through fitness, dedication, and professional guidance.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Programs</h4>
+                <ul>
+                    <li><a href="#programs">Weight Training</a></li>
+                    <li><a href="#programs">Personal Training</a></li>
+                    <li><a href="#programs">Nutrition Coaching</a></li>
+                    <li><a href="#programs">CrossFit</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://facebook.com/insidefitness" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://instagram.com/inside_fitness_999" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com/insidefitness" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://youtube.com/@insidefitness" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 inside fitness. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Music Toggle Button -->
+    <div class="music-toggle" id="musicToggle">
+        <i class="fas fa-music"></i>
+    </div>
+    <audio id="gymMusic" src="videos/gym-music.mp3" preload="auto" loop></audio>
+
+    <!-- AI Fitness Assistant Popup -->
+    <div class="ai-assistant" id="aiAssistant">
+        <div class="assistant-header">
+            <i class="fas fa-robot"></i>
+            <span>Fitness Assistant</span>
+            <button class="close-btn" onclick="closeAssistant()"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="assistant-content">
+            <p>Need help choosing the right fitness plan?</p>
+            <button class="btn btn-primary btn-small" onclick="openAssistant()">Get Help Now</button>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
