@@ -1,4 +1,9 @@
-<<<<<<< HEAD
+## 🌐 Live Demo
+
+🚀 Visit the Website Here:
+
+👉 [Live Demo](https://future-fs-03-umber.vercel.app)
+
 # 🏋️ inside fitness - Premium Gym & Fitness Website
 
 A highly modern, premium, and futuristic fitness website built with **HTML, CSS, and JavaScript** (No frameworks). This project showcases a professional-grade startup fitness brand with cutting-edge UI/UX design.
